@@ -120,12 +120,15 @@ The API provides access to artwork collections, artist information, dates, depar
 
 # Screenshots
 
+# 📸 Screenshots
+
 ## Home Screen
 
 ![Home Screen](screenshots/home.png)
 
-Main application screen with museum-inspired design and artwork search functionality.
+Main application screen with artwork search functionality.
 
+---
 
 ## Search Results
 
@@ -133,10 +136,13 @@ Main application screen with museum-inspired design and artwork search functiona
 
 Displays artwork search results retrieved from the Art Institute of Chicago API.
 
+---
 
 ## Artwork Details
 
 ![Artwork Details](screenshots/detaile.png)
+
+Displays detailed artwork information including artist, date, medium, department, and artwork ID.
 
 Shows detailed information for a selected artwork including artist, date, medium, department, and artwork identifier.
 
