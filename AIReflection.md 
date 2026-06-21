@@ -1,0 +1,20 @@
+# AI Reflection
+
+## 1. How Did You Use AI in This Assignment?
+
+I used AI to help me understand SwiftUI development,
+API integration, JSON decoding, and explanations that helped me build my ArtExplorer app. 
+I modified and tested the code to fit my project requirements.
+
+## 2. How Did You Understand, Verify, and Adapt the Code?
+
+I verified the code by building and testing the app in Xcode. 
+When errors occurred, I reviewed the code, fixed issues, and tested again. 
+I also customized the user interface by adding a museum-style theme and improving the application structure.
+
+## 3. What Did You Learn or Get Better At Through This Work?
+
+I improved my understanding of API integration, Async/Await, 
+URLSession, JSON decoding, and the MVVM architecture. 
+I also became more confident troubleshooting errors and building SwiftUI 
+applications that use live data from an external API.

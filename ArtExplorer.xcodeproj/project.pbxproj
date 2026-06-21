@@ -7,13 +7,13 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		848395C52FE35ED60051FD10 /* CanadaHeritageExplorer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CanadaHeritageExplorer.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		848395C52FE35ED60051FD10 /* ArtExplorer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ArtExplorer.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		848395C72FE35ED60051FD10 /* CanadaHeritageExplorer */ = {
+		848395C72FE35ED60051FD10 /* ArtExplorer */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = CanadaHeritageExplorer;
+			path = ArtExplorer;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -32,7 +32,7 @@
 		848395BC2FE35ED60051FD10 = {
 			isa = PBXGroup;
 			children = (
-				848395C72FE35ED60051FD10 /* CanadaHeritageExplorer */,
+				848395C72FE35ED60051FD10 /* ArtExplorer */,
 				848395C62FE35ED60051FD10 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -40,7 +40,7 @@
 		848395C62FE35ED60051FD10 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				848395C52FE35ED60051FD10 /* CanadaHeritageExplorer.app */,
+				848395C52FE35ED60051FD10 /* ArtExplorer.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,9 +48,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		848395C42FE35ED60051FD10 /* CanadaHeritageExplorer */ = {
+		848395C42FE35ED60051FD10 /* ArtExplorer */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 848395D02FE35ED70051FD10 /* Build configuration list for PBXNativeTarget "CanadaHeritageExplorer" */;
+			buildConfigurationList = 848395D02FE35ED70051FD10 /* Build configuration list for PBXNativeTarget "ArtExplorer" */;
 			buildPhases = (
 				848395C12FE35ED60051FD10 /* Sources */,
 				848395C22FE35ED60051FD10 /* Frameworks */,
@@ -61,13 +61,13 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				848395C72FE35ED60051FD10 /* CanadaHeritageExplorer */,
+				848395C72FE35ED60051FD10 /* ArtExplorer */,
 			);
-			name = CanadaHeritageExplorer;
+			name = ArtExplorer;
 			packageProductDependencies = (
 			);
 			productName = CanadaHeritageExplorer;
-			productReference = 848395C52FE35ED60051FD10 /* CanadaHeritageExplorer.app */;
+			productReference = 848395C52FE35ED60051FD10 /* ArtExplorer.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -85,7 +85,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 848395C02FE35ED60051FD10 /* Build configuration list for PBXProject "CanadaHeritageExplorer" */;
+			buildConfigurationList = 848395C02FE35ED60051FD10 /* Build configuration list for PBXProject "ArtExplorer" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -99,7 +99,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				848395C42FE35ED60051FD10 /* CanadaHeritageExplorer */,
+				848395C42FE35ED60051FD10 /* ArtExplorer */,
 			);
 		};
 /* End PBXProject section */
@@ -309,7 +309,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		848395C02FE35ED60051FD10 /* Build configuration list for PBXProject "CanadaHeritageExplorer" */ = {
+		848395C02FE35ED60051FD10 /* Build configuration list for PBXProject "ArtExplorer" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				848395CE2FE35ED70051FD10 /* Debug */,
@@ -318,7 +318,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		848395D02FE35ED70051FD10 /* Build configuration list for PBXNativeTarget "CanadaHeritageExplorer" */ = {
+		848395D02FE35ED70051FD10 /* Build configuration list for PBXNativeTarget "ArtExplorer" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				848395D12FE35ED70051FD10 /* Debug */,
